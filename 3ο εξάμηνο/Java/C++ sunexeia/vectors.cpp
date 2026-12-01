@@ -1,3 +1,5 @@
+//To vector einai san linked list
+//Sundeei diafora shmeia ths mnhmhs , pou den einai seiriaka
 #include <iostream>
 #include <vector>
 #include <algorithm>    // sort, find
