@@ -1,0 +1,35 @@
+Καθε pixel , επεξεργαζεται απο καποια bit
+-----------
+|Photoshop|
+-----------
+ 
+   INPUT     |    OUTPUT
+------------------------------
+CAMERA RAW   |     JEPG(BASELINE)
+PNG          |     PNG<- TRANSPARENCY
+             |     PSD<-ΔΙΑΦΑΝΕΙΑ
+             |     TIFF(ειναι πιο πανω απο το jpeg)
+             |     GIF(υπερσυμπιεσμενο , combine απο 2 καρε)
+PSD          |     PSD(INTER-PLATFORM)
+
+Σημαντικα elements ειναι τα pixels και το pixel denstity
+
+D P I
+(dots per inch)
+(300-600)
+
+ta ratios(αναλογιες) εχουμε 
+4:3
+4:2
+16:9
+
+Τα στοιχεια που μας ενδιαφερει σε μια εικονα ειναι το ratio και η διασταση
+PIXELS(DIMENSION)
+1920x1080
+
+extra ratios:
+13:8 ειναι για κορνιζα
+----------------------
+Α4
+Α3
+Α5 αυτα ειναι για φυλλα
