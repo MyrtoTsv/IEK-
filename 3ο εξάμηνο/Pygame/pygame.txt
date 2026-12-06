@@ -5,7 +5,8 @@ Pygame vivliothikh ths Python gia dhmiourgia paixnidwn.
 
 Installation:
 Sto vs , terminal new terminal kai grafoume
-1os tropos: pip install pygame(pithanotata na mhn doulepsei)
+1os tropos: pip install pygame(pithanotata na mhn doulepsei) 
+*pip install pygame-ce giati ta instructions den einai correct!
 2os tropos: py -m pip install -U pygame --user(autos leitourgei)
 
 Sta paxindia kai se ola ta grafika , o aksonas x einai anapoda. Einai panw o x kai o y einai kathetos pros ta aristera. moiazei etsi .Prwta stis suntetagmenes grafoume to x kai meta to y.
