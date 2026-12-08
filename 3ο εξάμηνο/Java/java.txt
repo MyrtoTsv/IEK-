@@ -1,0 +1,14 @@
+>Gia editor ->BlueJ , giati mas deixnei kai diagrams twn klasewn klp
+>Na valw java --version jdk sto pc mou(den exei shmasia h ekdosh
+
+h java einai pathmenh panw sthn c++
+einai cross platform glwssa(einai gia ola ta leitourgika susthmata)
+Otan anoigw to java ,fortwnei se ena diko tou java virtual machine
+to exe sthn java einai to class
+an exoume polla class arxeia , to kanoume jar
+
+An dwsw to jar gia na "treksei  efarmogh" den trexei. Gia na treksei, prepei to pc pou tha ektelestei na exei java
+java runtime enviroment , to jdk.To exei gia na mathei na trexei programmata se java, oxi na mporeis na grafeis java.
+
+gia to jdk:(java development kit)
+oracle java download , to jdk emperiexei to runtime , 
