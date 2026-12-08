@@ -6,7 +6,7 @@ public class HelloWorld
     //h main den einai pia sunarthsh,einai methodos.H methodos gia na kalestei xreiazetai na exoum ftiaksei object
     public static void main(String[] args)
     {   //Dhmiourgia antikeimenou:
-        //Class antikeimeno = new Class
+        //Class antikeimeno = new Constructor(kai oti theloume)
         Scanner myObj = new Scanner(System.in); //Create a Scanner object
         System.out.println("Enter username");
         //Print a message on the console
