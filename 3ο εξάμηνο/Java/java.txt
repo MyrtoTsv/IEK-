@@ -12,3 +12,6 @@ java runtime enviroment , to jdk.To exei gia na mathei na trexei programmata se 
 
 gia to jdk:(java development kit)
 oracle java download , to jdk emperiexei to runtime , 
+----------------------------------------------------------
+Spiti 8/12:
+na dw tis treis prwtes askhseis ths java
