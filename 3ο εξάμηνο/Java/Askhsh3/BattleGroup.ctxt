@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=BattleGroup
+comment1.params=ship1\ ship2\ ship3
+comment1.target=BattleGroup(StarShip,\ StarShip,\ StarShip)
+comment2.params=
+comment2.target=java.lang.String\ getName()
+comment3.params=
+comment3.target=int\ getSpeed()
+comment4.params=
+comment4.target=int\ getFirePower()
+comment5.params=
+comment5.target=void\ printGroupDetails()
+numComments=6
