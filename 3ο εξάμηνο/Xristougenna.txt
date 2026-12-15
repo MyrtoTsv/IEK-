@@ -3,3 +3,6 @@ Sto krantor stis shmeiwseis nennes ,exei thn ergasia , leei ergasia
 
 Java:
 askhsh 4 gia to spiti
+-Proupothetei to project ths askhshs 3.Kanoume tropopoihseis sthn Battle Group.
+-Gia paragwgh arithmwn apo 1 ews N ,random.nextInt(N)+1, tha kanoume import java.util.Random;
+
